@@ -4,34 +4,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkillProof | Prove Your Skills</title>
+    <title>SkillProof | Turn Skills Into Proof</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <nav class="navbar">
-        <h2>SkillProof</h2>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">S</span>
+            SkillProof
+        </a>
 
-        <div class="nav-links">
-            <a href="#">Home</a>
-            <a href="#">Features</a>
-            <a href="#">About</a>
-            <button>Get Started</button>
-        </div>
-    </nav>
+        <nav class="nav-links" id="navLinks">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#about">About</a>
+            <a href="#get-started" class="nav-button">Get Started ↗</a>
+        </nav>
 
-    <main class="hero">
-        <h1>Don't Just Claim Skills.<br>
-            <span>Prove Them.</span>
-        </h1>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    </header>
 
-        <p>
-            Track your technical skills, submit evidence,
-            identify skill gaps and build a stronger future.
-        </p>
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <div class="announcement">
+                    <span class="live-dot"></span>
+                    Your skills deserve more than just claims.
+                </div>
 
-        <button class="primary-btn">Start Your Journey</button>
+                <h1>
+                    Don't just claim<br>
+                    your skills. <span>Prove them.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Turn your projects, certificates and experience into
+                    meaningful evidence. Discover your skill gaps and build
+                    the career you actually want.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#get-started" class="primary-btn">Explore SkillProof ↗</a>
+                    <a href="#how-it-works" class="secondary-btn">See how it works</a>
+                </div>
+
+                <div class="trust-line">
+                    <span>✓</span> Evidence-based skill tracking
+                    <span>✓</span> Career-focused insights
+                </div>
+            </div>
+
+            <div class="dashboard-preview">
+                <div class="preview-top">
+                    <div>
+                        <span class="small-label">YOUR SKILL OVERVIEW</span>
+                        <h3>My Progress</h3>
+                    </div>
+                    <span class="status">● Active</span>
+                </div>
+
+                <div class="score-card">
+                    <div>
+                        <span class="small-label">SKILLS WITH EVIDENCE</span>
+                        <h2>08 <span>/ 12</span></h2>
+                    </div>
+                    <div class="score-circle">
+                        <span>67%</span>
+                    </div>
+                </div>
+
+                <div class="skill-list">
+                    <div class="skill-heading">
+                        <span>Skill evidence</span>
+                        <span>Progress</span>
+                    </div>
+
+                    <div class="skill">
+                        <div class="skill-info"><span>Java</span><span>85%</span></div>
+                        <div class="progress"><div class="bar java"></div></div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="skill-info"><span>JavaScript</span><span>65%</span></div>
+                        <div class="progress"><div class="bar js"></div></div>
+                    </div>
+
+                    <div class="skill">
+                        <div class="skill-info"><span>React</span><span>35%</span></div>
+                        <div class="progress"><div class="bar react"></div></div>
+                    </div>
+                </div>
+
+                <div class="gap-alert">
+                    <span class="alert-icon">✦</span>
+                    <div>
+                        <strong>Next skill to improve</strong>
+                        <p>React development — add project evidence.</p>
+                    </div>
+                </div>
+                <p class="demo-note">Illustrative dashboard preview · Sample data</p>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div><h2>01</h2><p>Track your skills</p></div>
+            <div><h2>02</h2><p>Submit your evidence</p></div>
+            <div><h2>03</h2><p>Find your skill gaps</p></div>
+            <div><h2>04</h2><p>Improve continuously</p></div>
+        </section>
+
+        <section class="features section" id="features">
+            <div class="section-heading">
+                <span class="eyebrow">WHAT YOU CAN DO</span>
+                <h2>Make your skills <span>count.</span></h2>
+                <p>Go beyond listing skills on a resume. Show what you can actually do.</p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon purple">✧</div>
+                    <h3>Skill Tracking</h3>
+                    <p>Record your technical skills, assess your current level and track your growth.</p>
+                    <span class="card-number">01 / TRACK</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon blue">↗</div>
+                    <h3>Evidence Verification</h3>
+                    <p>Connect projects, GitHub repositories and certificates to support your skills.</p>
+                    <span class="card-number">02 / VERIFY</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon green">⌁</div>
+                    <h3>Skill Gap Analysis</h3>
+                    <p>Compare your current abilities with the skills required for your target role.</p>
+                    <span class="card-number">03 / ANALYSE</span>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon orange">✦</div>
+                    <h3>Learning Roadmap</h3>
+                    <p>Get suggestions on what to learn next based on your identified skill gaps.</p>
+                    <span class="card-number">04 / IMPROVE</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="how-section section" id="how-it-works">
+            <div class="section-heading">
+                <span class="eyebrow">SIMPLE PROCESS</span>
+                <h2>From learning to <span>proving.</span></h2>
+                <p>Your journey towards becoming career-ready starts here.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <span class="step-number">01</span>
+                    <h3>Create your profile</h3>
+                    <p>Choose your career goal and add the skills you have learned.</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">02</span>
+                    <h3>Submit evidence</h3>
+                    <p>Attach projects, repositories and other supporting evidence.</p>
+                </div>
+                <div class="step">
+                    <span class="step-number">03</span>
+                    <h3>Discover your gaps</h3>
+                    <p>Understand which required skills need more development.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section" id="get-started">
+            <span class="eyebrow">YOUR NEXT STEP STARTS HERE</span>
+            <h2>Build skills. Show proof.<br><span>Move forward.</span></h2>
+            <p>Stop guessing where you stand. Start understanding what you can improve.</p>
+            <a href="mailto:hello@skillproof.example" class="primary-btn">Get Started ↗</a>
+            <p class="cta-note">Early project preview · More features coming soon</p>
+        </section>
     </main>
+
+    <footer>
+        <a href="#" class="logo"><span class="logo-icon">S</span> SkillProof</a>
+        <p>Built to turn learning into evidence.</p>
+        <span>© 2026 SkillProof</span>
+    </footer>
 
     <script src="script.js"></script>
 </body>
